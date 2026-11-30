@@ -23,7 +23,7 @@
         "name": "poke",
         "resolver": "git",
         "method": "semver",
-        "major": 17,
+        "major": 18,
         "sources": [
             "github.com/steinwurf/poke.git"
         ]
@@ -32,7 +32,7 @@
         "name": "verify",
         "resolver": "git",
         "method": "semver",
-        "major": 6,
+        "major": 7,
         "sources": [
             "github.com/steinwurf/verify.git"
         ]
