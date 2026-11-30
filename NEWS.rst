@@ -6,7 +6,8 @@ every change, see the Git log.
 
 Latest
 ------
-* tbd
+* Major: Update verify to version 7 and poke to version 18.
+* Minor: Remove the GCC Oldest and Clang Oldest CI builds.
 
 2.1.0
 -----

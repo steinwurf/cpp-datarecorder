@@ -1,8 +1,8 @@
 {
     "abacus": {
-        "commit_id": "2761617d06945fec60041bc40d32d91eb5c7af7a",
-        "resolver_info": "9.0.0",
-        "sha1": "660facfca3b2b4e7c870318f2d10047b25b6c103"
+        "commit_id": "c400696acfa8a90444d209d6d557d0da4e3acb47",
+        "resolver_info": "10.0.0",
+        "sha1": "00df1042bc30f45a1057250ca2ccd05394b8d2b8"
     },
     "abseil": {
         "commit_id": "d6a9562e974b409cbc8d1e44b40f713a80ff7d6c",
@@ -18,6 +18,11 @@
         "commit_id": "b824b289f1d8cbfeecc26743ea5579e5d3051c8c",
         "resolver_info": "11.1.0",
         "sha1": "f705097630cc09ecd747eaf3b5eef8966cfa4fba"
+    },
+    "cli11-source": {
+        "commit_id": "f862849488557eeee0397814a47449ecfdae0383",
+        "resolver_info": "f862849488557eeee0397814a47449ecfdae0383",
+        "sha1": "c907ae8559530944e520e22d1382be32d290ca77"
     },
     "endian": {
         "commit_id": "b3702d8d134a06b5829119934718a75f4e171699",
@@ -54,20 +59,15 @@
         "resolver_info": "v1.17.0",
         "sha1": "8600eafa3daedc694d3115677da0dda3af6a8633"
     },
-    "libassert-source": {
-        "commit_id": "60667829264ae01241257df7f1c7d6dba668eb9d",
-        "resolver_info": "v2.1.5",
-        "sha1": "650d881b8cb6cc1adf354d47d6353db6ec4fd6a5"
-    },
     "platform": {
         "commit_id": "9dacaa6bba5ff933d126620c073ddfe09e993336",
         "resolver_info": "6.1.0",
         "sha1": "7a014ba5a95cf7f0193213e95d3d2d8fcfa313b7"
     },
     "poke": {
-        "commit_id": "c6175a2954de4fa6bdafaa845d66c0c2990b96b2",
-        "resolver_info": "17.1.3",
-        "sha1": "26bfb0923f6668c93d72f6955e9f39d3dba0ce01"
+        "commit_id": "c0041c6f9d2770c2fc77c9ce3d48ac6c7c1c9aed",
+        "resolver_info": "18.0.1",
+        "sha1": "edddeb113de82acf4fcb53eb25c7b89b885c4614"
     },
     "protobuf": {
         "commit_id": "a32b1956282c0e89a8e24cecfcb1e46606071750",
@@ -90,18 +90,13 @@
         "sha1": "67edfd49ad879868b7d6a48b4e72d7f0cd969b46"
     },
     "toolchains": {
-        "commit_id": "655f6d386f0a9d4a0038388fdccb5fbfe463f1b0",
-        "resolver_info": "1.1.0",
+        "commit_id": "2200158cdc69c6de18d835b9b255867c946ad845",
+        "resolver_info": "1.5.1",
         "sha1": "443cb23b0570dffd39283d8679ec393ed809302f"
     },
     "verify": {
-        "commit_id": "42e744725e5a9f9e303da4b53446030a1a20a321",
-        "resolver_info": "6.1.0",
-        "sha1": "fed379602b6ea7bd611fc249daffa11b9e593800"
-    },
-    "zlib-source": {
-        "commit_id": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
-        "resolver_info": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
-        "sha1": "33283130debb8bf95a98929ff6cadd5bd9cb6a92"
+        "commit_id": "6a7f653a517d10a4d1ff3a8576c678d041863c2c",
+        "resolver_info": "7.1.0",
+        "sha1": "0ba276173d789fe8ca0e0ca9ae115308a0f4b5f3"
     }
 }
